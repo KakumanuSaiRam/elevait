@@ -1,0 +1,27 @@
+[
+  {
+    "profile_summary": "Senior Software Engineer, 8 years. Expert in Python, Java, Go. Advanced in Kubernetes, Docker, GCP. Intermediate SQL, Redis. Strengths: distributed systems, team leadership.",
+    "jd_snippets": "Requirements: 10+ years experience, Expert in system design, Experience with ML pipelines, Strong Python and Go, Kubernetes at scale, CI/CD expertise, Experience leading teams of 20+",
+    "target_role": "Staff Software Engineer"
+  },
+  {
+    "profile_summary": "Data Scientist, 4 years. Advanced in Python, R, TensorFlow, PyTorch. Intermediate SQL, Spark. Strengths: recommendation models, A/B testing, statistics.",
+    "jd_snippets": "Requirements: 5+ years ML experience, Production ML model deployment, MLOps (MLflow, Kubeflow), Feature engineering at scale, Real-time inference systems, Spark and distributed computing",
+    "target_role": "Senior ML Engineer"
+  },
+  {
+    "profile_summary": "AI Product Manager, 6 years. Expert in Product Management, GenAI Applications, LLM Orchestration. Advanced in RAG, Multi-Agent Systems, DSPy. Intermediate SQL, OLAP. Strengths: agentic frameworks, data products, stakeholder management.",
+    "jd_snippets": "Requirements: 5+ years product management, Experience shipping AI/ML products, Understanding of LLM evaluation, Familiarity with responsible AI, Cross-functional leadership, Technical depth in NLP/GenAI",
+    "target_role": "AI Product Manager"
+  },
+  {
+    "profile_summary": "Frontend Developer, 2 years. Advanced React, TypeScript. Intermediate CSS, Next.js, GraphQL. Beginner in testing, CI/CD. Strengths: UI design sense, fast learner.",
+    "jd_snippets": "Requirements: 5+ years frontend experience, Expert React/TypeScript, System design for frontend, Performance optimization, Testing (unit, integration, e2e), Mentoring junior developers, Accessibility expertise",
+    "target_role": "Senior Frontend Engineer"
+  },
+  {
+    "profile_summary": "DevOps Engineer, 5 years. Expert in Terraform, AWS, Docker. Advanced Kubernetes, CI/CD, Python. Intermediate monitoring. Strengths: infrastructure automation, cost optimization.",
+    "jd_snippets": "Requirements: 7+ years, Multi-cloud (AWS + GCP/Azure), Kubernetes at scale (500+ pods), Service mesh (Istio), Security and compliance automation, FinOps, Architecture decision making",
+    "target_role": "Cloud Architect"
+  }
+]

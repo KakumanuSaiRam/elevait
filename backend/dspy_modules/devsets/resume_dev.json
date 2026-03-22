@@ -1,0 +1,22 @@
+[
+  {
+    "resume_text": "John Smith\nSenior Software Engineer at Google\njohn@email.com | 555-0100 | San Francisco\n\nSummary: Experienced engineer building distributed systems.\n\nExperience:\nGoogle, Senior SWE, 2020-Present\n- Built distributed caching system reducing latency by 40%\n- Led migration of 3 services to Kubernetes\n\nAmazon, SWE, 2017-2020\n- Developed API gateway handling 1M req/day\n\nEducation: BS CS Stanford 2017\n\nSkills: Python, Java, Go, Kubernetes, Docker, GCP, PostgreSQL, System Design",
+    "target_role": "Staff Software Engineer"
+  },
+  {
+    "resume_text": "Emily Zhang\nFrontend Developer\n\nReact developer with 2 years experience. Built responsive web apps.\n\nExperience:\nStartup Inc, Frontend Dev, 2023-Present\n- Built customer dashboard in React\n\nSkills: React, TypeScript, CSS",
+    "target_role": "Senior Frontend Engineer"
+  },
+  {
+    "resume_text": "Kakumanu Sai Ram\nkakumanusairam.ksr@gmail.com | +91 81256 37051 | Bangalore, India\n\nProfessional Summary\nAI Product Manager with 6.5+ years building data products and AI systems at scale. Launched conversational analytics platform saving 40% analyst bandwidth using agentic frameworks (ReACT, SWARM, RAG). Expert in orchestrating engineering teams to build OLAPs, data pipelines on 20PB+ warehouses.\n\nExperience:\nPaytm, Associate PM, Jan 2025-Present\n- Launched MetaQL saving $84K annually\n- Built Prism conversational analytics platform\n\nSkills: Product Management, Product Roadmap, GenAI Applications, LLM Orchestration, Multi Agent Architectures, RAG, DSPy, LangGraph, SQL, OLAP Design, Looker, Superset, Tableau, Streamlit, Stakeholder Management, A/B Experimentation\n\nEducation: BTech ECE, IIST, 2019",
+    "target_role": "AI Product Manager"
+  },
+  {
+    "resume_text": "Alex R\nDevOps\n\nManaged cloud infra. 5 years.\nSkills: AWS, Docker, Terraform\nExperience: AWS, DevOps Engineer, 2019-2024",
+    "target_role": "Cloud Architect"
+  },
+  {
+    "resume_text": "Dr. Sarah Chen\nSenior Data Scientist\nschen@research.edu\n\nPhD Statistics, MIT, 2019\nMS Statistics, MIT, 2017\n\nNetflix, Senior Data Scientist, 2019-Present\n- Built recommendation engine improving engagement 15%\n- Led A/B testing framework redesign\n- Published 3 papers on causal inference in RecSys\n\nGoogle Research, Intern, Summer 2018\n- Contributed to TensorFlow probability library\n\nSkills: Python, R, TensorFlow, PyTorch, Causal Inference, A/B Testing, SQL, Spark, Statistics, Machine Learning, Deep Learning, Bayesian Methods\n\nPublications: 5 peer-reviewed papers",
+    "target_role": "Senior ML Engineer"
+  }
+]

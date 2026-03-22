@@ -1,0 +1,27 @@
+[
+  {
+    "profile_summary": "Senior SWE targeting Staff. 8 years. Strong systems, needs ML and leadership growth.",
+    "gap_summary": "Readiness: 65%. Gaps: ML Pipeline Design (critical, 40h), Team Leadership at Scale (high, 20h), System Design Documentation (medium, 15h). Matched: Python, Go, Kubernetes, Docker.",
+    "readiness_score": 65
+  },
+  {
+    "profile_summary": "Data Scientist targeting Senior ML Engineer. 4 years. Strong modeling, needs production ML and MLOps.",
+    "gap_summary": "Readiness: 55%. Gaps: MLOps (critical, 30h), Production Deployment (critical, 25h), Feature Engineering at Scale (high, 20h), Distributed Computing (high, 15h). Matched: Python, TensorFlow, PyTorch, A/B Testing.",
+    "readiness_score": 55
+  },
+  {
+    "profile_summary": "AI PM targeting AI PM at top tier. 6 years. Strong product and GenAI, needs evaluation and responsible AI.",
+    "gap_summary": "Readiness: 85%. Gaps: LLM Evaluation Frameworks (medium, 15h), Responsible AI Practices (medium, 10h), AI Ethics Governance (low, 8h). Matched: Product Management, GenAI, LLM Orchestration, RAG, Stakeholder Management.",
+    "readiness_score": 85
+  },
+  {
+    "profile_summary": "Junior Frontend targeting Senior. 2 years. Good React basics, needs depth in all areas.",
+    "gap_summary": "Readiness: 30%. Gaps: System Design (critical, 40h), Testing (critical, 30h), Performance Optimization (high, 25h), Accessibility (high, 20h), Mentoring (medium, 15h). Matched: React, TypeScript.",
+    "readiness_score": 30
+  },
+  {
+    "profile_summary": "DevOps targeting Cloud Architect. 5 years. Strong automation, needs multi-cloud and architecture.",
+    "gap_summary": "Readiness: 60%. Gaps: Multi-Cloud Strategy (critical, 35h), Service Mesh (high, 20h), Security Automation (high, 25h), FinOps (medium, 15h). Matched: Terraform, AWS, Docker, Kubernetes.",
+    "readiness_score": 60
+  }
+]

@@ -1,0 +1,40 @@
+# Environment
+.env
+*.pyc
+__pycache__/
+.venv/
+venv/
+
+# Data (cached, user-generated)
+data/cached_jobs/*.json
+data/saved_news/*.json
+data/feedback/*.jsonl
+
+# Keep directory structure
+!data/cached_jobs/.gitkeep
+!data/saved_news/.gitkeep
+!data/feedback/.gitkeep
+
+# Frontend build
+frontend/node_modules/
+frontend/dist/
+frontend/.vercel/
+
+# DSPy artifacts (generated, not committed)
+backend/dspy_modules/artifacts/*.json
+backend/dspy_modules/artifacts/**/*
+!backend/dspy_modules/artifacts/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+/tmp/
+
+# Claude Code
+.claude/

@@ -1,0 +1,22 @@
+[
+  {
+    "resume_text": "John Smith, Senior Software Engineer at Google. 8 years of experience. Built distributed systems serving 100M users. Skills: Python, Java, Go, Kubernetes, Docker, GCP, System Design, Microservices, gRPC, PostgreSQL. Led team of 12 engineers. Stanford CS degree.",
+    "target_role": "Staff Software Engineer"
+  },
+  {
+    "resume_text": "Sarah Chen, Data Scientist at Netflix. 4 years experience. Built recommendation models improving engagement by 15%. Skills: Python, R, TensorFlow, PyTorch, SQL, Spark, A/B Testing, Statistics, Machine Learning, Deep Learning. MS Statistics from MIT.",
+    "target_role": "Senior ML Engineer"
+  },
+  {
+    "resume_text": "Kakumanu Sai Ram, AI Product Manager at Paytm. 6.5+ years building data products and AI systems at scale. Launched conversational analytics platform saving 40% analyst bandwidth. Skills: Product Management, Product Strategy, GenAI Applications, LLM Orchestration, Multi Agent Architectures, RAG, DSPy, LangGraph, SQL, OLAP Design, Looker, Superset, Stakeholder Management, A/B Experimentation.",
+    "target_role": "AI Product Manager"
+  },
+  {
+    "resume_text": "Emily Zhang, Frontend Developer. 2 years experience at a startup. Built React apps with TypeScript. Skills: React, TypeScript, CSS, Tailwind, Next.js, GraphQL, Jest, Figma. Bachelor's in CS from UC Berkeley.",
+    "target_role": "Senior Frontend Engineer"
+  },
+  {
+    "resume_text": "Alex Rivera, DevOps Engineer at AWS. 5 years. Managed infrastructure for 50+ services. Skills: Terraform, AWS, Docker, Kubernetes, CI/CD, GitHub Actions, Python, Bash, Monitoring, Prometheus, Grafana, Linux. Reduced deployment time by 70%.",
+    "target_role": "Cloud Architect"
+  }
+]
